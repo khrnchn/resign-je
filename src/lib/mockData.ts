@@ -147,6 +147,15 @@ export const mockDevelopers: Developer[] = [
         last_resigned_at: '2026-01-20'
     },
     {
+        id: '18',
+        name: 'Abbas Puzi',
+        title: 'Senior Software Engineer',
+        location: 'Malaysia',
+        avatar_url: 'https://github.com/abbaspuzi.png',
+        resignation_count: 4,
+        last_resigned_at: '2026-12-10'
+    },
+    {
         id: '15',
         name: 'Jensen Huang',
         title: 'Co-founder & ex-CEO, Nvidia',
