@@ -163,6 +163,15 @@ export const mockDevelopers: Developer[] = [
         avatar_url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/330px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg',
         resignation_count: 1,
         last_resigned_at: '2026-11-12'
+    },
+    {
+      id: '19',
+      name: 'Muaz Wazir',
+      title: 'Senior Software Engineer',
+      location: 'Malaysia',
+      avatar_url: 'https://avatars.githubusercontent.com/u/46921717',
+      resignation_count: 4,
+      last_resigned_at: '2026-12-10'
     }
 ];
 
@@ -262,4 +271,4 @@ export const mockDeveloperAwards: DeveloperAward[] = [
         award_id: '6', // Fresh Start for Arif Johar (1 resignation)
         awarded_at: '2025-04-16T00:00:00Z'
     }
-]; 
+];
